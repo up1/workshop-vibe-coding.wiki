@@ -3,6 +3,7 @@
 ### Cursor rules
 * https://cursor.directory/
 * https://www.cursorrules.org/
+* https://playbooks.com/rules
 * https://github.com/PatrickJS/awesome-cursorrules
 * https://github.com/sanjeed5/awesome-cursor-rules-mdc
 
