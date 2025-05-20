@@ -11,6 +11,7 @@
 * https://gist.github.com/aashari/07cc9c1b6c0debbeb4f4d94a3a81339e
 * https://github.com/eyaltoledano/claude-task-master/tree/main/.cursor
 * https://github.com/up1/inbox-zero/tree/main/.cursor
+* https://github.com/SlyyCooper/cursorrules-architect
 
 ### Memory Bank
 * https://github.com/vanzan01/cursor-memory-bank
