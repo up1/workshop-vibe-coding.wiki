@@ -28,5 +28,20 @@ project/
 * Reuse rules when you find yourself repeating prompts in chat
 
 ### 1.3 [MCP](https://docs.cursor.com/context/model-context-protocol) (Model Context Protocol)
+* List of MCP Server
+  * https://mcp.so/
 * Config in `.cursor/mcp.json`
+
+
+Example with [SQLite server](https://mcp.so/server/mcp_sqlite_poc/madhavarora1988)
+```
+{
+    "mcpServers": {
+      "sqlite": {
+        "command": "uvx",
+        "args": ["mcp-server-sqlite", "--db-path", "/Users/somkiatpuisungnoen/data/slide/AI/demo-20250519/demo01/test_db.db"]
+      }
+    }
+}
+```
 
