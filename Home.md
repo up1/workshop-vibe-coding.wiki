@@ -45,3 +45,7 @@ Example with [SQLite server](https://mcp.so/server/mcp_sqlite_poc/madhavarora198
 }
 ```
 
+Try with prompt
+* List employee from SQlite
+
+
