@@ -1,5 +1,8 @@
 # Reference Websites
 
+### Cursor rules
+* https://github.com/PatrickJS/awesome-cursorrules
+* https://github.com/sanjeed5/awesome-cursor-rules-mdc
 
 ### Example Rules
 * https://gist.github.com/jukbot/d0b78a14ab77d9d92bd8e01e18efe90a
