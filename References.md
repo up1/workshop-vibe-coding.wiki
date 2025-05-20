@@ -1,6 +1,7 @@
 # Reference Websites
 
 ### Cursor rules
+* https://cursor.directory/
 * https://github.com/PatrickJS/awesome-cursorrules
 * https://github.com/sanjeed5/awesome-cursor-rules-mdc
 
